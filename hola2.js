@@ -3,5 +3,5 @@ let nombre = "Eduardo";
 console.log("Hola, soy" + nombre);
 nombre = "programador";
 console.log(nombre);
-let edad = "23"
-console.log("Tengo" + edad);
+let edad = "23 años";
+console.log("Tengo " + edad);
